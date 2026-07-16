@@ -1,0 +1,73 @@
+======================================================
+  SISTEM PREDIKSI MALARIA — CARA MENJALANKAN
+======================================================
+
+LANGKAH 1: Extract ZIP
+-----------------------
+Klik kanan file ZIP → Extract All → pilih lokasi
+
+
+LANGKAH 2: Buka CMD di folder hasil extract
+---------------------------------------------
+- Buka folder hasil extract di File Explorer
+- Klik address bar atas → ketik: cmd → Enter
+
+
+LANGKAH 3: Install dependensi (hanya sekali)
+---------------------------------------------
+Double-click file: install.bat
+
+ATAU manual lewat CMD:
+  pip install -r requirements.txt
+
+
+LANGKAH 4 (OPSIONAL): Install TabPFN
+---------------------------------------------
+Jika ingin akurasi lebih tinggi dengan TabPFN:
+  pip install torch --index-url https://download.pytorch.org/whl/cpu
+  pip install tabpfn
+
+Tanpa TabPFN, sistem tetap berjalan normal dengan XGBoost saja.
+
+
+LANGKAH 5: Jalankan server
+----------------------------
+Double-click file: run.bat
+
+ATAU manual lewat CMD:
+  python app.py
+
+Tunggu sampai muncul:
+  * Running on http://0.0.0.0:8000
+
+ untuk hosting:
+ngrok http 8000
+LANGKAH 6: Buka browser
+-------------------------
+Ketik di browser: http://localhost:8000
+
+
+LANGKAH 7: Training Model
+----------------------------
+1. Di halaman Dashboard, klik tombol "Mulai Training"
+2. Tunggu beberapa detik sampai muncul notifikasi "Training Selesai"
+3. Model siap digunakan untuk prediksi
+
+
+LANGKAH 8: Prediksi
+----------------------------
+1. Klik menu "Prediksi Kasus" di sidebar kiri
+2. Isi semua parameter (provinsi, bulan, suhu, curah hujan, dll)
+3. Pilih model: XGBoost / TabPFN / Ensemble
+4. Klik "Jalankan Prediksi"
+5. Hasil prediksi akan muncul di panel kanan
+
+
+PENTING
+-------
+- JANGAN tutup jendela CMD selama menggunakan aplikasi
+- File dataset_malariae.csv WAJIB ada di folder yang sama dengan app.py
+- TabPFN bersifat opsional, sistem tetap akurat dengan XGBoost saja
+- Jika port 8000 terpakai, edit app.py bagian PORT di baris paling bawah
+
+======================================================

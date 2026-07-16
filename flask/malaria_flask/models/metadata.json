@@ -1,0 +1,63 @@
+{
+  "metrics": {
+    "xgb": {
+      "acc": 98.9,
+      "mae": 1304.2,
+      "rmse": 1980.8,
+      "r2": 0.989
+    },
+    "tab": {
+      "acc": 99.9,
+      "mae": 324.4,
+      "rmse": 579.7,
+      "r2": 0.9991
+    },
+    "ens": {
+      "acc": 99.5,
+      "mae": 853.8,
+      "rmse": 1298.1,
+      "r2": 0.9953
+    },
+    "fi": {
+      "Kasus_Terkonfirmasi": 77.82,
+      "Kematian": 8.26,
+      "prov_enc": 4.54,
+      "Annual_Parasite_Incidence": 4.06,
+      "Populasi": 2.39,
+      "musim_enc": 1.53,
+      "Curah_Hujan_mm": 0.29,
+      "Jumlah_Puskesmas": 0.28,
+      "Tenaga_Kesehatan": 0.2,
+      "Kelembaban_Persen": 0.15,
+      "Kelambu_Didistribusikan": 0.15,
+      "Rumah_Disemprot_IRS": 0.13,
+      "Suhu_Rata_Celsius": 0.12,
+      "Bulan": 0.07
+    },
+    "tabpfn_used": true,
+    "tabpfn_version": "2.0.6",
+    "n_samples": 2473,
+    "n_provinsi": 21,
+    "tahun_range": "2015–2026",
+    "backend": "XGBoost"
+  },
+  "feature_cols": [
+    "Bulan",
+    "Populasi",
+    "Kasus_Terkonfirmasi",
+    "Kematian",
+    "Annual_Parasite_Incidence",
+    "Curah_Hujan_mm",
+    "Suhu_Rata_Celsius",
+    "Kelembaban_Persen",
+    "Jumlah_Puskesmas",
+    "Tenaga_Kesehatan",
+    "Kelambu_Didistribusikan",
+    "Rumah_Disemprot_IRS",
+    "prov_enc",
+    "musim_enc"
+  ],
+  "target": "Kasus_Malaria",
+  "trained_at": "2026-07-15 20:26:16",
+  "tabpfn_saved": true
+}

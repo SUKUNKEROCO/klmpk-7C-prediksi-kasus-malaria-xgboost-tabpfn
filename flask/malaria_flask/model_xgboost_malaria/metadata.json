@@ -1,0 +1,45 @@
+{
+  "tanggal_disimpan": "2026-07-15 06:42:21",
+  "feature_cols": [
+    "Bulan",
+    "Populasi",
+    "Kasus_Terkonfirmasi",
+    "Kematian",
+    "Annual_Parasite_Incidence",
+    "Curah_Hujan_mm",
+    "Suhu_Rata_Celsius",
+    "Kelembaban_Persen",
+    "Jumlah_Puskesmas",
+    "Tenaga_Kesehatan",
+    "Kelambu_Didistribusikan",
+    "Rumah_Disemprot_IRS",
+    "prov_enc",
+    "musim_enc"
+  ],
+  "target": "Kasus_Malaria",
+  "jumlah_data_training": 1978,
+  "jumlah_data_testing": 495,
+  "metrik_evaluasi": [
+    {
+      "Model": "XGBoost",
+      "MAE": 1261.68,
+      "RMSE": 1939.12,
+      "R\u00b2": 0.9895,
+      "Akurasi (%)": 98.9
+    },
+    {
+      "Model": "TabPFN",
+      "MAE": 408.61,
+      "RMSE": 753.07,
+      "R\u00b2": 0.9984,
+      "Akurasi (%)": 99.8
+    },
+    {
+      "Model": "Ensemble (XGBoost+TabPFN)",
+      "MAE": 851.49,
+      "RMSE": 1347.27,
+      "R\u00b2": 0.9949,
+      "Akurasi (%)": 99.5
+    }
+  ]
+}
